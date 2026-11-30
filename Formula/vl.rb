@@ -1,28 +1,28 @@
 class Vl < Formula
   desc "Terminal workbench for browsing code, reviewing diffs, and making quick edits"
   homepage "https://github.com/foursmith/vl"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/foursmith/vl/releases/download/v0.2.0/vl_0.2.0_darwin_arm64.tar.gz"
-      sha256 "d651038e65b296d409764a30ade41ebb8e083565339c8b570da95409f6f008bc"
+      url "https://github.com/foursmith/vl/releases/download/v0.3.0/vl_0.3.0_darwin_arm64.tar.gz"
+      sha256 "3441eedc4afed619529a89d10b7837e19182b240e47ae57cffe22044d1ddb1fa"
     end
     on_intel do
-      url "https://github.com/foursmith/vl/releases/download/v0.2.0/vl_0.2.0_darwin_x86_64.tar.gz"
-      sha256 "a13ad29149633a2e574f05b3dfe297dcc3f3296a37b8c89aa2130f88168b63fc"
+      url "https://github.com/foursmith/vl/releases/download/v0.3.0/vl_0.3.0_darwin_x86_64.tar.gz"
+      sha256 "b6eb7021e525a07b94013c2905f64dfa94995dc485c4709ff2f89f5cf685cd9c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/foursmith/vl/releases/download/v0.2.0/vl_0.2.0_linux_arm64.tar.gz"
-      sha256 "37926dff65b28dc7fb65f14a2741424f5bbc3dd9c2a07fb28bcd669da838a0f3"
+      url "https://github.com/foursmith/vl/releases/download/v0.3.0/vl_0.3.0_linux_arm64.tar.gz"
+      sha256 "dea51d7333bc5af7e85ed75448cec0629409bd88e49112d597d8c44012a52e9a"
     end
     on_intel do
-      url "https://github.com/foursmith/vl/releases/download/v0.2.0/vl_0.2.0_linux_x86_64.tar.gz"
-      sha256 "645e80284922db6827fdead01153f467350f0298b22c9d5a73e6996f7cb20264"
+      url "https://github.com/foursmith/vl/releases/download/v0.3.0/vl_0.3.0_linux_x86_64.tar.gz"
+      sha256 "8fd79d52d601c13704396c2db9f2cb77dbae8c7390b2afe95e26a1bde6b4799e"
     end
   end
 
